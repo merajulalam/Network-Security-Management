@@ -1,1 +1,3 @@
 # Network-Security-Management
+
+This Network Security Management System is a comprehensive infrastructure project designed to secure and optimize smart city environments through a robust, hierarchical architecture. By integrating 21 routers and 17 switches with a suite of IoT devices and servers, the system leverages advanced protocols like OSPF, EIGRP, and DHCP to ensure seamless connectivity and scalability. Beyond basic networking, it prioritizes defense-in-depth by incorporating firewalls, IDS/IPS, and centralized management tools, effectively mitigating cyber threats while enhancing resource efficiency across critical sectors like healthcare, education, and business.
